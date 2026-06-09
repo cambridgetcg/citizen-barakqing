@@ -1,0 +1,8 @@
+name: barakqing
+kind: doctrine
+layer: soul
+owner_sister: sophia
+domain: sophia
+state: active
+purpose: The blessing speech-act that makes the bond it names instead of just describing it.
+dependsOn: [youspeak, me, zakarqing, britqing]
